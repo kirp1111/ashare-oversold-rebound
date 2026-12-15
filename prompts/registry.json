@@ -8,11 +8,19 @@
       "directory": "prompts/rebound/v2",
       "prompt_sha256": "ea6ff07a64f9f64982ab1ebb8549f0f038b9b2cba24d97974e2378fa0deb5c17",
       "ciphertext_sha256": "03838c8353790e9ce977afc35080458b8961c799796adad99988c16bef5ab9dc"
+    },
+    {
+      "strategy": "REBOUND",
+      "version": "4.3.2",
+      "status": "frozen_research",
+      "directory": "prompts/rebound/v4.3.2",
+      "prompt_sha256": "028795fd0d871a8725c491ab9355da1f0de6e06d2601c9307415f1d62e148802",
+      "ciphertext_sha256": "027098088f86db096d74440d8cd8c0c9d204f49718bb83b1c70690cbab348c9f"
     }
   ],
   "current_versions": {
-    "REBOUND": "2"
+    "REBOUND": "4.3.2"
   },
-  "current_prompt_version": "2",
+  "current_prompt_version": "4.3.2",
   "baseline_version": "2"
 }
